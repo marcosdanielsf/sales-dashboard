@@ -1,0 +1,14 @@
+[00:00:00.772] Server  LOG      ✓ Ready in 580ms
+[00:00:08.017] Server  ERROR    ⨯ Error: supabaseUrl is required.
+[00:00:08.201] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.331] Browser ERROR   uncaughtError: Error: supabaseUrl is required.
+[00:00:25.453] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:00:25.453] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./sales-dashboard/sales-dashboard/lib/supabase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:25.454] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:00:25.647] Server  LOG      ✓ Compiled in 111ms
+[00:00:25.941] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:32.057] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:32.058] Server  LOG      ✓ Compiled in 297ms
+[00:03:38.601] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:43.213] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:04.208] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
